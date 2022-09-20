@@ -7,6 +7,17 @@ Welcome to the TSM_CodingEnvironment wiki!
 - virtualenv -p python3 GeneralPython310
 - activate virtualenv source mytest/bin/activate
 
+
+Install Java:
+- brew install openjdk
+- echo 'export PATH="/opt/homebrew/opt/openjdk/bin:$PATH"' >> ~/.zshrc
+- sudo ln -sfn /opt/homebrew/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
+- export CPPFLAGS="-I/opt/homebrew/opt/openjdk/include"
+
+To allow yourself to create plots using Latex:
+- brew install texlive
+
+
 Python packages
 1. Numpy
 2. Scipy
