@@ -1,5 +1,12 @@
 Welcome to the TSM_CodingEnvironment wiki!
 
+- Install homebrew
+- Brew the latest version of python
+- Pip install virtualenv (pip3 install virtualenv)
+- Create new virtualenv
+- virtualenv -p python3 GeneralPython310
+- activate virtualenv source mytest/bin/activate
+
 Python packages
 1. Numpy
 2. Scipy
