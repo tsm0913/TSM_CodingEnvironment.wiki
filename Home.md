@@ -25,7 +25,8 @@ Python packages
 4. Wheel
 5. Numba
 6. Joblib
-7. PyQt5
+7. PyQt5 (deprecated)
 8. PyQt6
 9. glueviz
-10
+10. scanpy
+11. decoupler
