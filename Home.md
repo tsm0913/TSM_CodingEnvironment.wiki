@@ -37,6 +37,7 @@ pip3 install numpy;
 pip3 install numba;
 pip3 install scipy;
 pip3 install matplotlib;
+pip3 install ipympl;
 pip3 install dill;
 pip3 install wheel;
 pip3 install Cython;
