@@ -51,4 +51,6 @@ pip3 install biomart;
 pip3 install conorm;
 pip3 install scanpy;
 pip3 install decoupler;
+pip3 install FlowCal;
+pip3 install mpl-scatter-density;
 ```
