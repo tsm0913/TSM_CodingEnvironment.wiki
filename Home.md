@@ -32,6 +32,7 @@ Python packages
 11. decoupler
 
 ```
+pip install --upgrade pip;
 pip3 install numpy;
 pip3 install numba;
 pip3 install scipy;
