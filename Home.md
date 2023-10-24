@@ -30,3 +30,5 @@ Python packages
 9. glueviz
 10. scanpy
 11. decoupler
+
+`pip3 install`
