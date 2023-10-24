@@ -31,4 +31,19 @@ Python packages
 10. scanpy
 11. decoupler
 
-`pip3 install`
+```
+pip3 install numpy;
+pip3 install numba;
+pip3 install scipy;
+pip3 install matplotlib;
+pip3 install wheel;
+pip3 install pandas;
+pip3 install anndata;
+pip3 install joblib;
+pip3 install pyqt6;
+pip3 install htseq;
+pip3 install biomart
+pip3 install conorm;
+pip3 install scanpy;
+pip3 install decoupler;
+```
