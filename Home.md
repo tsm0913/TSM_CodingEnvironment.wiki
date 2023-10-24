@@ -4,7 +4,7 @@ Welcome to the TSM_CodingEnvironment wiki!
 - Brew the latest version of python
 - Pip install virtualenv (pip3 install virtualenv)
 - Create new virtualenv
-- virtualenv -p python3 GeneralPython310
+- virtualenv -p python3 VirtualEnvironments/Python311
 - activate virtualenv source mytest/bin/activate
 
 
