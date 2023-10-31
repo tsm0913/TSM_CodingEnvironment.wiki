@@ -53,4 +53,6 @@ pip3 install scanpy;
 pip3 install decoupler;
 pip3 install FlowCal;
 pip3 install mpl-scatter-density;
+pip3 install leidenalg;
+pip3 install pydeseq2;
 ```
