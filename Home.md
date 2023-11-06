@@ -53,6 +53,7 @@ pip install htseq;
 pip install biomart;
 pip install conorm;
 pip install scanpy;
+pip install harmonypy;
 pip install FlowCal;
 pip install mpl-scatter-density;
 pip install leidenalg;
