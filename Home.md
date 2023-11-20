@@ -32,6 +32,7 @@ Python packages
 11. decoupler
 
 ```
+python -m pip install 'suite2p[gui]';
 pip install --upgrade pip;
 pip install git+https://github.com/saezlab/decoupler-py.git;
 pip install git+https://github.com/saezlab/omnipath.git;
@@ -59,3 +60,20 @@ pip install mpl-scatter-density;
 pip install leidenalg;
 pip install pydeseq2;
 ```
+
+pip install --upgrade pip;
+pip install numpy;
+pip install numba;
+pip install scipy;
+pip install matplotlib;
+pip install ipykernel;
+pip install ipympl;
+pip install dill;
+pip install wheel;
+pip install Cython;
+pip install pysam;
+pip install pandas;
+pip install anndata;
+pip install joblib;
+pip install pyqt6;
+pip install mpl-scatter-density;
