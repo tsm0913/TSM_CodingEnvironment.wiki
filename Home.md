@@ -1,12 +1,11 @@
 Welcome to the TSM_CodingEnvironment wiki!
 
+# Setting up your Mac for computational analysis
 - Install homebrew
 - Brew the latest version of python
 ```
 brew install python-tk@3.12
 ```
-- Pip install virtualenv (pip3 install virtualenv)
-- Create new virtualenv
 - virtualenv -p python3 VirtualEnvironments/Python311
 - activate virtualenv source mytest/bin/activate
 
