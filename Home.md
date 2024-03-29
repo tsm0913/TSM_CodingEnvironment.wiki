@@ -86,3 +86,27 @@ pip install htseq;
 pip install biomart
 pip install decoupler
 ```
+
+
+**Python 3.10 venv**
+
+```
+python -m pip install 'suite2p[gui]';
+pip install --upgrade pip;
+pip install numpy;
+pip install numba;
+pip install scipy;
+pip install matplotlib;
+pip install ipykernel;
+pip install ipywidgets;
+pip install widgetsnbextension;
+pip install ipympl;
+pip install dill;
+pip install wheel;
+pip install Cython;
+pip install pandas;
+pip install anndata;
+pip install joblib;
+pip install pyqt6;
+pip install mpl-scatter-density;
+```
