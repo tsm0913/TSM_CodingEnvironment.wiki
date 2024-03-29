@@ -111,4 +111,6 @@ pip install pyqt6;
 pip install mpl-scatter-density;
 pip install fissa;
 pip install tuncat;
+pip install pybaselines;
+pip install aicsimageio;
 ```
