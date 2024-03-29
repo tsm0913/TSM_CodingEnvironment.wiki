@@ -91,8 +91,8 @@ pip install decoupler
 **Python 3.10 venv**
 
 ```
-python -m pip install 'suite2p[gui]';
 pip install --upgrade pip;
+python -m pip install 'suite2p[gui]';
 pip install numpy;
 pip install numba;
 pip install scipy;
@@ -109,4 +109,6 @@ pip install anndata;
 pip install joblib;
 pip install pyqt6;
 pip install mpl-scatter-density;
+pip install fissa;
+pip install tuncat;
 ```
