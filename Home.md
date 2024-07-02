@@ -117,6 +117,14 @@ pip install aicsimageio;
 
 
 **Python 3.12 venv**
+```
+echo "What is the Python directory?"; read pythonDir;
+echo "What is the Virtual Environment name?"; read venvName;
+
+$pythonDir -m venv ~/VirtualEnvironments/$venvName;
+```
+
+
 
 ```
 pip install --upgrade pip;
