@@ -137,9 +137,10 @@ pip install joblib;
 pip install pyqt6;
 pip install mpl-scatter-density;
 pip install conorm;
+pip install biomart;
 pip install pydeseq2;
-pip install scanpy;
 pip install htseq;
-pip install biomart
-pip install decoupler
+pip install scanpy;
+pip install harmonypy;
+pip install decoupler;
 ```
