@@ -150,6 +150,7 @@ pip install pydeseq2;
 pip install htseq;
 pip install scanpy;
 pip install leidenalg;
+pip install louvain;
 pip install harmonypy;
 pip install decoupler;
 ```
