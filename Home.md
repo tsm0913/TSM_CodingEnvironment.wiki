@@ -128,9 +128,9 @@ $pythonDir -m venv ~/VirtualEnvironments/$venvName;
 
 ```
 pip install --upgrade pip;
-pip install numpy;
 pip install numba;
-pip install scipy;
+pip install -v "scipy==1.13.1";
+pip install -v "numpy==1.26.4";
 pip install matplotlib;
 pip install ipykernel;
 pip install ipympl;
