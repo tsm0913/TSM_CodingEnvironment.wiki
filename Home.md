@@ -154,5 +154,5 @@ pip install louvain;
 pip install harmonypy;
 pip install decoupler;
 pip install omnipath;
-
+pip install logger;
 ```
